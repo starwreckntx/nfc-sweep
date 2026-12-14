@@ -110,6 +110,19 @@ public class MainActivity extends Activity implements NfcAdapter.ReaderCallback 
         title.setText("NFC SWEEP  ·  HUE & LOGIC");
         root.addView(title);
 
+        LinearLayout nav = new LinearLayout(this);
+        Button bt = btn("Bluetooth");
+        Button cell = btn("Cell watch");
+        nav.addView(bt, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        nav.addView(cell, new LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f));
+        root.addView(nav);
+        bt.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) { startActivity(new Intent(MainActivity.this, BleActivity.class)); }
+        });
+        cell.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) { startActivity(new Intent(MainActivity.this, CellActivity.class)); }
+        });
+
         status = tv(34, Color.WHITE, true);
         status.setGravity(Gravity.CENTER);
         status.setPadding(pad, pad * 2, pad, pad * 2);
