@@ -2,7 +2,7 @@
 
 Android app (Samsung / any NFC phone, Android 5.0+) that holds the NFC reader open and alarms the moment any 13.56 MHz NFC chip answers. Built for security sweeps of surfaces and objects.
 
-**Download:** see [Releases](../../releases/latest).
+**Download:** [releases/NFC-Sweep-1.0.apk](releases/NFC-Sweep-1.0.apk) (SHA-256 in `releases/NFC-Sweep-1.0.apk.sha256`; signer cert SHA-256 `b94f8fe37ff6ac10878fe396fd6bb49bb738bed726904f7726836e23b1a90161`).
 
 ## Use
 1. Tap **Start sweep**. The screen stays on and shows green **CLEAR**.
